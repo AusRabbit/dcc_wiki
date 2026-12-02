@@ -32,3 +32,17 @@ clover-leaf magic. A few watched them go with sunken, hollow eyes.
 wooden stairs, guards at the front door and a vase of flowers on the entry table — until the
 bruisers knock it over. His office is at the bottom of the stairs, full of scattered gold, with
 a library whose shelves hold pots of gold instead of books.
+
+## Return in Session 04
+
+The approaches had become barricades and ambush points. [[shillelagh-bruiser|Bruisers]]
+circulated through the tunnels, laughing and attacking in waves. At the mansion itself,
+the workers and guards were absent. The front steps concealed a spike pit; Darcy jumped
+clear when they collapsed.
+
+Inside, burning barrels and rubbish had replaced the furniture. New internal gates could
+be manipulated without keys, as Frank discovered, but the System AI sealed the exterior
+bars for the boss battle. The office globe hid the sisters' bones.
+
+The party killed [[fergal-goldgrip]], recovered the bones and fled as leprechauns flooded
+back towards the house. The fate of the enslaved goblins was not established.

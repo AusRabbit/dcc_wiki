@@ -31,3 +31,9 @@ If the party doesn't find the stairwell in time, the floor collapses and everyth
 flattened like a pancake.
 
 This is a tutorial floor: you gain skills here by trying things ([[levelling-skills]]).
+
+## Latest position
+
+At the end of [[session-04]], [[fergal-goldgrip]] is dead and the party has escaped his
+house with the sisters' bones. They still need to return to [[the-graves]] and reach the
+stairwell. They remain on Floor 1.

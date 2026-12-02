@@ -23,13 +23,14 @@ silver player-killer skull for [[dale-prosky]]. He says it was a team effort.
 ## Kit
 
 - [[tire-iron]] — main hand.
-- [[canoe-paddle]] — his best melee weapon. **Repossessed by [[fergal-goldgrip]]** and still in his office.
+- [[canoe-paddle]] — his best melee weapon. repossessed by [[fergal-goldgrip]], then recovered after his death in [[session-04]].
 - [[short-bow]] — two-handed. He picked it back up off the bone-pit floor.
 - [[paddle-club]] — still on his attack bar.
 - Magic Missile — learned from the [[magic-missile-spell-book]].
 - [[silver-rings|Silver Ring of Intelligence]].
 - [[helm-of-the-bone-collector|Bone helm]], made from the [[bone-carapace]] — taken off mid-fight in [[session-03]], after it nearly got him killed.
 - Scrolls of Paladin's Smite and Upgrade, healing and mana potions, and rope.
+- Eighteen [[miscellaneous-junk]] looted from the bruisers in [[session-04]].
 - A goblin corpse — [[the-goblin-prisoner]], throat slit, picked up outside the safe room.
 - [[double-pluggers]] — feet, +1 DR.
 - A poison antidote. He gave the other to [[darcy-smith]].
@@ -38,6 +39,10 @@ silver player-killer skull for [[dale-prosky]]. He says it was a team effort.
 ## Skills
 
 Skills, ranks and levels are tracked on the dashboard. See [[levelling-skills]] for how they grow.
+
+In [[session-04]], he tried Quarterstaff with the tire iron and Explosive Handling with
+dynamite. These were ticked as untrained attempts; the choice of a new skill and advancement
+were deferred. He also used Perception to work out Fergal's internal gates.
 
 ## Moments
 
@@ -52,6 +57,9 @@ Skills, ranks and levels are tracked on the dashboard. See [[levelling-skills]] 
 - Down to one health slot, he scratched [[the-scratcher]] and buried a hill in lube. Hours later, it put him down a flight of stairs.
 - Set the devil's lettuce on fire to get the party into [[fergal-goldgrip]]'s mansion.
 - Threw four thousand gold in the air so they could get out again.
+- Saved Darcy from a bruiser's club with a nudge of his paddle, then ended the corridor fight with a critical overhead blow.
+- Saved the storeroom ambush, rolled dynamite at Fergal and followed it with Magic Missile.
+- Found the sisters' bones in the office globe and recovered his lost gear as the leprechauns closed in.
 
 > [!note] He renamed himself mid-session
 > Started [[session-00]] as *The Unpaid Intern of the Dungeon*, asked for a do-over, and

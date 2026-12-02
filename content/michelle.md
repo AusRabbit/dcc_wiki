@@ -49,6 +49,9 @@ came out with her wings wrapped nervously round herself. *Every year this happen
 ready for use. Bugs in the game.* Michelle is lucky to be alive. She stayed behind in
 [[session-03]] while Mauritius looked after her.
 
+At the start of [[session-04]], Mauritius said she needed another six hours of recovery.
+She stayed at the guild while Frank and Darcy went back to Fergal.
+
 Not a player character. In the GM's words, she's played loosey-goosey, so she won't slow
 combat down.
 

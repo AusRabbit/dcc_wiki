@@ -32,3 +32,8 @@ They're tiny, but they hit like a truck.
 - Clubbed from behind by Frank and finished off by Darcy with its own kind of club.
 - Paddled into a wall in Fergal's mansion, breaking its neck.
 - One got away with the bone. Several more are still guarding Fergal's house.
+
+In [[session-04]], more bruisers ambushed the party at a barricaded intersection, circling
+through the surrounding corridors and coming in waves. Three were killed; another fled.
+One fought on blinded by a companion's blood. Frank finished the last attacker with a
+critical paddle blow. More leprechauns approached the mansion after Fergal's death.

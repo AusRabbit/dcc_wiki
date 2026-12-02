@@ -4,7 +4,7 @@ group: "Loot & Gear"
 type: item
 conf: hi
 floor: "1"
-dek: "Crafting fodder. Darcy carries it. Ten left."
+dek: "Crafting fodder and trash gold. Both crawlers carry it now."
 ---
 
 Looting the four goblin bodies after the fight in [[session-01]] took an hour and turned up
@@ -15,4 +15,12 @@ bigger of the two.
 
 - **Torch** — two junk and an hour. The GM wouldn't knock the hour off for [[frank-doyle]]'s engineering, because time is of the essence. The torch scattered the [[rats]] in the sewer.
 
-Ten left.
+Ten left for Darcy after the torch.
+
+## Session 04
+
+- [[frank-doyle]] looted eighteen from the corridor bruisers.
+- [[darcy-smith]] received six from Fergal's body, bringing his recorded total to sixteen.
+
+The bruisers' ordinary gear was treated as junk, suitable for selling for trash gold
+later. No further junk spending was recorded in [[session-04]].

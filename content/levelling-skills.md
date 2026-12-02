@@ -57,3 +57,12 @@ roll, and had nothing to show for them. Frank spread his hours and did better.
 > The **Skills** and **Spells** catalogues at the bottom of the sidebar list everything in
 > the game. If you're gunning for something, say it out loud to the System AI. It might
 > listen.
+
+## Session 04: awards pending
+
+Frank ticked untrained Quarterstaff and Explosive Handling; Darcy ticked Hide in Shadows.
+These are attempts, not confirmed new ranks. Skill awards were deferred until the end of
+the following session, with the usual limit of keeping one new skill per crawler.
+
+Darcy also asked about Acute Ears, but it is passive and could not be acquired by an
+untrained attempt. Race and class selection come on Floor 3.

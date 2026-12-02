@@ -30,12 +30,15 @@ the natural leader of the team.
 - A scroll of Second Chance, bandages, crawler biscuits, dynamite, and a poison antidote from Frank.
 - Healing potions. He handed one to Frank at the graves.
 - [[potion-of-skill]] — permanent +2 to a skill. Saving it.
-- [[miscellaneous-junk]] — ten left, after the torch.
+- [[miscellaneous-junk]] — ten after the torch, plus six from Fergal in [[session-04]].
 - A Bible and a set of jumper cables ([[oddments]]).
 
 ## Skills
 
 Skills, ranks and levels are tracked on the dashboard. See [[levelling-skills]] for how they grow.
+
+In [[session-04]], he tried Hide in Shadows in Fergal's storeroom. Frank's intervention
+made it work. It was ticked as an untrained attempt; skill awards were deferred.
 
 ## Moments
 
@@ -52,3 +55,6 @@ Skills, ranks and levels are tracked on the dashboard. See [[levelling-skills]] 
 - Hit a spud mortar's ammo crate and turned the gunner into mashed potato.
 - Tried to bribe a bruiser with a thousand gold. It went badly.
 - Dived into the scrum for gold in Fergal's office and came out with Betsy.
+
+- Leapt over the spike pit beneath Fergal's front steps and claimed he knew it was there.
+- Shot Fergal twice after Frank's dynamite ambush, dodged the fire poker, then finished him with Betsy to the groin in [[session-04]].

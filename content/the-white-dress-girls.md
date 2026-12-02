@@ -46,3 +46,9 @@ graves at [[the-graves]] — *taken before their time*. Then the leprechauns dug
 took it to [[fergal-goldgrip]]. The dappled sunlight went out, and the girls started giggling again. This time every third
 or fourth giggle was a scream. The GM called them *the twins*. The party got out before they
 showed up.
+
+## Bones recovered
+
+In [[session-04]], the party recovered the bones from a hidden compartment in
+[[fergal-goldgrip]]'s office globe after killing him. They have not yet returned them to
+[[the-graves]]. Whether that will quiet the sisters is still unresolved.

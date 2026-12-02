@@ -137,10 +137,10 @@ you roll with Disadvantage.
 
 - **Untrained → Disadvantage.** Roll two d20s and take the lower. Trying anyway ticks the skill.
 - **Hidden → Advantage.** Frank's first Magic Missile came from behind cover.
-- **Hotlist your stuff.** Ten slots. Anything not on it costs an action to dig out. The spell, the shotgun and the potions belong there.
+- **Hotlist your stuff.** Twelve slots, as clarified in [[session-04]]. Spend one action to reorganise the list. Weapons, spells and potions need to be on it to use them in combat.
 - **Mana doesn't come back mid-fight.** Only rest, potions or a buff will do it.
 - **Mobs:** ordinary mobs get a move and one attack each, split evenly across the party. Bosses and elites get one action *per crawler*.
-- **In hand or on the hotlist.** A button on your attack bar isn't the weapon. If it isn't in your hand, swapping it out of the hotlist is free as part of an attack. Digging it out of your inventory costs an action.
+- **Knowing it isn't enough.** In [[session-04]], holding a weapon or knowing a spell did not bypass the hotlist. Frank had to add Magic Missile before casting it, just as Darcy had to add Betsy before shooting.
 - **Not evading saves an action, but it can cost you.** Darcy let the Bone Collector hit him to keep both actions, and got Staggered: his next action couldn't be a move.
 - **Minor Injury** is −2 to checks, and a second one becomes long-term. A gold standard healing potion mends one.
 - **Applying damage** — right-click your token on the battle map.

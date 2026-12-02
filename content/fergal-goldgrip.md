@@ -3,7 +3,7 @@ title: "Fergal Goldgrip"
 group: "Bestiary"
 type: mob
 conf: mid
-status: active
+status: dead
 floor: "1"
 short: "Fergal"
 dek: "Level 6 neighbourhood boss. Emerald tweed, a ledger on a chain, and every coin anyone owes him."
@@ -30,5 +30,26 @@ brought his gold shelves down on top of him, but neither crawler landed a hit. A
 repossession, the GM offered a way out: Frank threw four thousand gold in the air, and while
 every leprechaun scrambled for it, [[darcy-smith]] grabbed Betsy back.
 
-**Fergal still has:** Frank's canoe paddle, the four thousand gold, and the sisters' bones. One of his
+**After Session 03, Fergal had:** Frank's canoe paddle, the four thousand gold, and the sisters' bones. One of his
 bruisers dug them up at [[the-graves]] and brought them straight here.
+
+## Session 04: the rematch
+
+By [[session-04]], he had traded the tweed for bare skin, oil and knuckle wraps, and
+carried a fire poker. His mansion was full of burning barrels, rubbish and new internal
+barriers. The exterior bars sealed the crawlers inside for the fight.
+
+He moved quickly through the internal gates, but [[frank-doyle]] spotted that they had no
+locks and learned to work them. Frank and [[darcy-smith]] hid in a storeroom, ambushed him
+with dynamite and followed it with two shotgun blasts. Fergal leapt at Darcy, missed, and
+lodged his poker in the door frame. Frank hit him with Magic Missile; Darcy killed him
+with a shotgun blast to the groin.
+
+His death opened the gates. The party recovered the sisters' bones from a hidden
+compartment in his office globe, and recovered Frank's lost item. Other leprechauns were
+rushing back as they fled.
+
+**Loot identified so far:** six [[miscellaneous-junk]] for Darcy, hand wraps, an anklet and
+a removable tattoo bearing a cross, a heart and *mum*. The special items' effects and the
+rest of the haul were not specified. Recovery of the exact four thousand gold was not
+confirmed.

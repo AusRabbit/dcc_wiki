@@ -31,3 +31,9 @@ giggle a scream. See [[the-white-dress-girls]].
 
 > [!note] A way down
 > The map shows a staircase in this room: one of the floor's stairwells.
+
+## Bones recovered
+
+In [[session-04]], the party killed [[fergal-goldgrip]] and recovered the sisters' bones
+from his office globe. They escaped his house with them, but had not returned here or
+reburied the bones by the end of the session. The stairwell remains their destination.
