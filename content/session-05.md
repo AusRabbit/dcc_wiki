@@ -12,6 +12,8 @@ and finally stood on the hill at [[the-graves]] with what was left of the sister
 [[the-white-dress-girls|Shifty Goblin Sisters]] were waiting for them. Nobody killed them in the
 end. Somebody just had to count the skulls.
 
+![Can't leave people behind, hide in the shadows, the [[bowling-ball-of-death|bowling ball]], napalm, two skulls, thank you, and down to [[floor-02|Floor Two]]](img/s05-two-skulls-two-graves.jpg)
+
 ## The Turf War
 
 Six hours slipped by on the walk back through the tutorial floor's tunnels. With
