@@ -23,3 +23,6 @@ polished stairs of [[fergal-goldgrip]]'s mansion, and he went all the way down o
 
 > [!warning] Name unconfirmed
 > Frank called it a scratcher at the table. Check the exact name on his sheet.
+
+> [!note] Not the only scratcher
+> Darcy has one too: the [[nebular-roulette-scratcher]], which does damage instead of lube.

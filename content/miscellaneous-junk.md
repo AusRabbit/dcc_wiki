@@ -24,3 +24,8 @@ Ten left for Darcy after the torch.
 
 The bruisers' ordinary gear was treated as junk, suitable for selling for trash gold
 later. No further junk spending was recorded in [[session-04]].
+
+## Session 05
+
+- [[darcy-smith]] went through a pile of corpses for anything worth having, but had a hard time telling good from bad and mostly came away with junk.
+- He spent four building the [[bowling-ball-of-death]], leaving him with twenty.

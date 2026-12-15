@@ -32,8 +32,14 @@ flattened like a pancake.
 
 This is a tutorial floor: you gain skills here by trying things ([[levelling-skills]]).
 
-## Latest position
+## Bosses out of their rooms
 
-At the end of [[session-04]], [[fergal-goldgrip]] is dead and the party has escaped his
-house with the sisters' bones. They still need to return to [[the-graves]] and reach the
-stairwell. They remain on Floor 1.
+By [[session-05]], [[mauritius]] had word that a couple of neighbourhood bosses had broken
+containment, which isn't meant to happen on the first floor. With [[fergal-goldgrip]] dead,
+the leprechauns were scattered and the goblins were winning the turf war.
+
+## Left behind
+
+The party laid the sisters to rest at [[the-graves]] in [[session-05]], and the stairs opened
+up beneath the graves. They went down to [[floor-02]]. [[oliver]] stayed at the
+[[tutorial-guild]] with Mauritius.

@@ -4,7 +4,7 @@ group: "Crawlers"
 type: crawler
 conf: hi
 status: active
-floor: "1"
+floor: "2"
 player: gy0410
 short: "Frank"
 aliases: ["Frankie", "Frankie Doyle", "The Unpaid Intern of the Dungeon", "UIOTD"]
@@ -60,6 +60,25 @@ were deferred. He also used Perception to work out Fergal's internal gates.
 - Saved Darcy from a bruiser's club with a nudge of his paddle, then ended the corridor fight with a critical overhead blow.
 - Saved the storeroom ambush, rolled dynamite at Fergal and followed it with Magic Missile.
 - Found the sisters' bones in the office globe and recovered his lost gear as the leprechauns closed in.
+- Talked Darcy into saving [[oliver]]: *we can't leave people behind*. Then pulled the spear out, which went badly.
+- Tipped the sisters' bones into one grave and kicked dirt over them. *What an asshole*, said the sisters.
+- Looked for clues mid-fight and worked out the sisters had to be split up, and that the bones had been buried wrong.
+- Poured all his mana into a Magic Missile the moment the sisters let go of each other. A massive success.
+
+## Quotes
+
+- [[session-00]] — *This is my isekai moment. I've been gaming all my life for this moment. My time has come to shine.*
+- [[session-00]] — *I'm more freaked out by the man with a shotgun than the world ending.*
+- [[session-01]] — *Look at me, you ugly goblins!*
+- [[session-01]] — *Look, I'm useless, but I don't give up.*
+- [[session-02]] — *This is why I've been reading all the manga. This is my moment. I am the hero of the story.*
+- [[session-02]] — *Why do I pour lube on someone when I could just pour water?*
+- [[session-03]] — *No, no, I've taken drugs. I'm back to full now.*
+- [[session-03]] — *We don't want to be here when the crazy ladies show up again and fill it with blood.*
+- [[session-04]] — *I believe in myself.*
+- [[session-04]] — *My Magic Missile is not a weapon. It's a skill. I don't know. It's magic.*
+- [[session-05]] — *We can't leave people behind. There aren't that many of us left.*
+- [[session-05]] — *You never know, bro.* (On whether one goblin girl could have two heads.)
 
 > [!note] He renamed himself mid-session
 > Started [[session-00]] as *The Unpaid Intern of the Dungeon*, asked for a do-over, and

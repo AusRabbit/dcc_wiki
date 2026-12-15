@@ -4,7 +4,7 @@ group: "Crawlers"
 type: crawler
 conf: hi
 status: active
-floor: "1"
+floor: "2"
 player: aussiebapps7569
 dek: "Long-haul trucker. Sawn-off shotgun. Knows people."
 ---
@@ -30,7 +30,8 @@ the natural leader of the team.
 - A scroll of Second Chance, bandages, crawler biscuits, dynamite, and a poison antidote from Frank.
 - Healing potions. He handed one to Frank at the graves.
 - [[potion-of-skill]] — permanent +2 to a skill. Saving it.
-- [[miscellaneous-junk]] — ten after the torch, plus six from Fergal in [[session-04]].
+- [[miscellaneous-junk]] — twenty, after spending four on the [[bowling-ball-of-death]] in [[session-05]].
+- [[nebular-roulette-scratcher]] — from a loot box. Damage on a spin, with a small chance it hits him instead.
 - A Bible and a set of jumper cables ([[oddments]]).
 
 ## Skills
@@ -58,3 +59,23 @@ made it work. It was ticked as an untrained attempt; skill awards were deferred.
 
 - Leapt over the spike pit beneath Fergal's front steps and claimed he knew it was there.
 - Shot Fergal twice after Frank's dynamite ambush, dodged the fire poker, then finished him with Betsy to the groin in [[session-04]].
+
+- Crawled Rambo-style through a corpse pile to find [[oliver]], and hid all three of them in a nook with his banana hand over Frank's face.
+- Built the [[bowling-ball-of-death]] and threw it at the sisters. It missed, but it split them up.
+- Sucker-punched a goblin sister in the head with his bare hands, as Mauritius told him to, and earned the System AI's favour.
+- Counted the skulls. Two skulls, two graves. That laid the sisters to rest and opened the stairs to [[floor-02]].
+
+## Quotes
+
+- [[session-00]] — *I guess we're doing this.* (Beer in one hand, shotgun in the other, walking towards the light.)
+- [[session-00]] — *I'm going to finish my beer, crumple the can, hit him in the head and say: I recommend you get out of the way.*
+- [[session-01]] — *I don't know what's ahead of us, but I know if we stick together, we might have a chance.*
+- [[session-01]] — *I'm not going to say who. I'm not going to say where. So getting a gun wasn't a problem for me.*
+- [[session-02]] — *Hasta la vista, rat.*
+- [[session-02]] — *How do you like that, Frankie? Hey Frankie, toss me the vape. I think that earns a vape.*
+- [[session-03]] — *I'm very charismatic.* (Shortly before the bribe went badly.)
+- [[session-03]] — *Yeah, well. That looks good to me.*
+- [[session-04]] — *Because I'm Darcy, a.k.a. the coolest guy in this dungeon thus far.*
+- [[session-04]] — *Let's just bust the front door down and start taking asses and kicking names.*
+- [[session-05]] — *I'm trusting you, Frankie.*
+- [[session-05]] — *I love bowling, man.*

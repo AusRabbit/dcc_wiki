@@ -37,3 +37,15 @@ giggle a scream. See [[the-white-dress-girls]].
 In [[session-04]], the party killed [[fergal-goldgrip]] and recovered the sisters' bones
 from his office globe. They escaped his house with them, but had not returned here or
 reburied the bones by the end of the session. The stairwell remains their destination.
+
+## Session 05
+
+The party came back with the bones and [[michelle]]. When Frank stepped onto the mound, the
+sunlight went out, a chilling wind cut across the room, and the
+[[the-white-dress-girls|Shifty Goblin Sisters]] sealed the room for a boss battle. Blood seeped
+up through the tiles around the hill and later caught fire.
+
+Frank's quick burial — tip the bag in, kick dirt over it — didn't work. There were enough bones
+for two bodies and there were two graves. Darcy laid them out properly, one skull to each grave,
+and the sisters went quietly. Then the graves gave way to reveal a staircase down to
+[[floor-02]].

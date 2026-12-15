@@ -5,6 +5,7 @@ Biscuit Bomb
 Bone Carapace
 Bone Helm
 Borant
+Bowling Ball of Death
 Canoe Paddle
 Cascadia
 Cheryl
@@ -24,9 +25,11 @@ Miscellaneous Junk
 Mom's Emergency Poncho
 Motorcycle Jacket
 Nailed Two-by-Four
+Nebular Roulette Scratcher
 Neighbourhood Map
 Noosa
 Oddments
+Oliver
 Paddle Club
 Potion of +2 Skill
 Rats
@@ -43,11 +46,11 @@ Steel-Capped Work Boots
 The Bone Collector
 The Bone Pit
 The Borant Corporation
-The Girls in White Dresses
 The Goblin Prisoner
 The Graves
 The Leprechaun Quarter
 The Scratcher
+The Shifty Goblin Sisters
 The Stairwell
 The Syndicate
 The Tutorial Guild

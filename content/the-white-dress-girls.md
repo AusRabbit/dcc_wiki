@@ -1,11 +1,12 @@
 ---
-title: "The Girls in White Dresses"
+title: "The Shifty Goblin Sisters"
 group: "Bestiary"
 type: mob
 conf: hi
-status: active
+status: retired
 floor: "1"
-dek: "Two of them. Green-skinned. Laughing. Possibly the sisters."
+aliases: ["Shifty Goblin Sisters", "Goblin Sisters", "The Girls in White Dresses"]
+dek: "Two green-skinned girls in white dresses, always holding hands. A boss pair. Laid to rest, not killed."
 ---
 
 First heard as children's laughter coming from ahead and behind at the same time. Twice
@@ -52,3 +53,32 @@ showed up.
 In [[session-04]], the party recovered the bones from a hidden compartment in
 [[fergal-goldgrip]]'s office globe after killing him. They have not yet returned them to
 [[the-graves]]. Whether that will quiet the sisters is still unresolved.
+
+## Boss battle
+
+In [[session-05]], Frank stepped onto the mound at [[the-graves]] with their bones, and the
+System AI named them: **the Shifty Goblin Sisters**. Green skin, bleach-white hair, matching
+dresses *to die for*. They love to play with the guests and hunt them to an early grave. They
+stood by the entrance holding hands while the room sealed shut, and blood bubbled up through
+the tiles all around the hill.
+
+What the party learned about them:
+
+- They are very fast, and they use the drop around the hill to break line of sight, then come up out of nowhere.
+- Blood spray: four hands in a little dance, and a spray of molten blood.
+- Chill stare: they hold hands and stare, and the blood on the floor crawls up your legs. Closing your eyes and turning away seems to help.
+- Burning cyclone: when they hug, the blood on the floor whips up around them and tears into anyone nearby.
+- They are always holding hands. Split them up and they're weaker. Frank worked that out by looking for clues.
+- They shrugged off [[michelle]]'s Fire Fingers, but the fire set the blood on the floor alight.
+- When one took a sucker punch from Darcy and her neck snapped, the other one straightened it for her.
+- A lazy burial insults them. Frank tipped the bones in and kicked dirt over them: *What an asshole.*
+
+## Laid to rest
+
+They were never killed. Darcy sorted the bones properly — two skulls, two graves — and the
+hissing stopped. *I feel better. What about you?* They decided to go and get some food, since
+it had been a while since they ate, and strolled off hand in hand in pristine white dresses.
+They looked back, smiled, said *thank you*, and skipped off into the dungeon. The graves gave
+way to reveal stairs down to [[floor-02]].
+
+Nobody got a kill for them. The GM suggested that might come back to haunt the party.

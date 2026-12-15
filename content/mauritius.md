@@ -30,6 +30,10 @@ corner. She has *many cycles* left on her contract, and she won't break it to te
 the stairwell is. When the party came back from the leprechauns, she had warm tea and biscuits
 waiting.
 
+In [[session-05]] she took in the dying crawler [[oliver]], chewing betel nut, and
+warned the party from a leaflet that some neighbourhood bosses on [[floor-01]] had broken
+containment. *You could grind for three days and then die.*
+
 ## How she works at the table
 
 Any time the GM has rules advice to give, it comes as a flashback to a conversation with
@@ -48,6 +52,9 @@ can flash back to her with questions too.
 - Don't let them see how good something is, or they'll patch it out. *They did it to me.*
 - The live audience gets bored if you're constantly destroying things. Weak attacks, hand-to-hand, improvised weapons and bare-knuckle boxing earn [[ai-favour]]. Use the shotgun if you're going to die, of course.
 - If you don't find the stairwell in time, the floor collapses and flattens like a pancake.
+- Bosses are supposed to stay confined to their rooms. A couple on Floor 1 have broken out, and they're killing crawlers faster than they should. Find the stairs, and think long and hard about going down them: it'll be patched by the next floor.
+- She isn't allowed to sell or give crawlers potions. An enterprising crawler will find his own.
+- Mix it up. They love it when you mix it up. Use your bare hands. Be a man.
 
 > [!warning] Spelling unconfirmed
 > At the table she's *Mauritius* (with an exotic slant), once *Maurice*, and once

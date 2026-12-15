@@ -46,3 +46,8 @@ bars for the boss battle. The office globe hid the sisters' bones.
 
 The party killed [[fergal-goldgrip]], recovered the bones and fled as leprechauns flooded
 back towards the house. The fate of the enslaved goblins was not established.
+
+## After Fergal
+
+By [[session-05]] the leprechaun forces were thinned out and scattered, and goblin raiders had
+moved in. The goblins were winning the turf war, thanks to the party knocking off Fergal.

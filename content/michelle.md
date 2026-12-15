@@ -4,7 +4,7 @@ group: "NPCs & Guides"
 type: npc
 conf: hi
 status: active
-floor: "1"
+floor: "2"
 aliases: ["Big Tits McGee", "Big Titty McGee", "BTM", "BTJ", "Big T McGee"]
 dek: "Ballerina from Perth. Better with a two-by-four than anyone expected. Casts Fire Fingers, sometimes on herself."
 ---
@@ -59,3 +59,15 @@ combat down.
 > She corrected the party — *my name is Michelle, not Big Tits McGee* — and was immediately
 > renamed BTJ instead. In [[session-01]] Darcy apologised for the nickname, promised to class
 > it up, and kept using it. Every variant is listed above so they all resolve here.
+
+## Session 05
+
+Back on her feet, and the hard way: Frank and Darcy hid from her footsteps in a dark nook, and
+Darcy's shout made her jump two foot in the air. *Jesus Christ, Darcy. What is wrong with you?*
+Her hands had healed. *They patched it.* She clicked her fingers and flames appeared.
+
+At [[the-graves]] she scouted the room, went back to back with Darcy on the hill and flanked
+the sisters with him. Her Fire Fingers did nothing to them, but it set the blood on the floor
+alight. Then the sisters' burning cyclone engulfed her in napalm blood, and her next two casts
+missed and set her on fire again. She came out of it furious. *This spell is fucking useless.*
+She went down to [[floor-02]] with the boys.

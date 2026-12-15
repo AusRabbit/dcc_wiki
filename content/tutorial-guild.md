@@ -17,3 +17,6 @@ skills — and according to her it's more like a portal: there are many doors an
 entrances. The party spent four hours here in [[session-01]] before she threw them out.
 
 Rules advice from the GM now arrives as flashbacks to this room.
+
+In [[session-05]] the party carried the wounded crawler [[oliver]] here, and Mauritius kept
+him when they left for [[the-graves]]. Darcy built the [[bowling-ball-of-death]] here.
